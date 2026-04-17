@@ -20,4 +20,4 @@ It includes a hero section, about me, project cards, skills list, and contact li
  Setup
 Clone the repo and open `index.html` in a browser:
 ```bash
-git clone git@github.com:YourUsername/personal-portfolio.git
+
