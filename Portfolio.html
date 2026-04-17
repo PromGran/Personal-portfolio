@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Portfolio - Projects</title>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <ul class="nav-container">
+                <li class="logo"><a href="index.html">Portfolio</a></li>
+
+                <li class="nav-links">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-toggle" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+        <!--Portfolio Hero Section-->
+        <section class="portfolio-hero">
+            <img src="Images/Child.jpeg" alt="My Picture" alt="Professional headshot of Granton Wafula" class="profile-image" >
+            <h1>My Portfolio</h1>
+            <p>Get in touch with my latest projects and technical skills.</p>
+        </section>
+
+        <!-- Projects Section -->
+    <section class="section projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>E-Commerce Platform</h3>
+                <p>A full-stack e-commerce solution with user authentication, payment processing, and inventory management. Features include real-time product search, shopping cart functionality, and admin dashboard for order management.</p>
+                <div class="tech-stack">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>MongoDB</span>
+                    <span>Stripe API</span>
+                    <span>Redux</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <h3>Task Management App</h3>
+                <p>A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features. Includes project boards, deadline tracking, and notification system.</p>
+                <div class="tech-stack">
+                    <span>Vue.js</span>
+                    <span>Firebase</span>
+                    <span>Tailwind CSS</span>
+                    <span>WebSocket</span>
+                    <span>Vuex</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <h3>Weather Dashboard</h3>
+                <p>A responsive weather dashboard that provides detailed forecasts, interactive maps, and location-based weather alerts. Features include historical data visualization and customizable weather widgets.</p>
+                <div class="tech-stack">
+                    <span>JavaScript</span>
+                    <span>Chart.js</span>
+                    <span>OpenWeather API</span>
+                    <span>Leaflet Maps</span>
+                    <span>CSS Grid</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+         <!-- Skills Section -->
+    <section class="section skills">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+            <li>Frontend Development (HTML, CSS, JavaScript)</li>
+            <li>React & Vue.js Frameworks</li>
+            <li>Node.js & Express.js Backend</li>
+            <li>Database Management</li>
+            <li> API Design & Development</li>
+            <li> Control with Git & GitHub</li>
+            <li>Responsive Design & Mobile-First Development</li>
+            <li>Agile Development Methodologies</li>
+            <li>Cloud Services</li>
+        </ul>
+    </section>
+
+     <!-- Contact Section -->
+    <section class="section contact">
+        <h2>Contact Me</h2>
+        <div class="contact-content">
+            <p>I'm always interested in discussing new opportunities, creative projects, or potential collaborations. Feel free to reach out if you'd like to connect!</p>
+            <div class="contact-links">
+                <a href="mailto:john.doe@example.com" class="contact-link">Email Me</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>2026 Grantony | Developed by HTML & CSS</p>
+        <P><a href="grantonywanjala@gmail.com">Contact Me</a></P>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                const navLinks = document.querySelector('.nav-links');
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+        </body>
+        </html>

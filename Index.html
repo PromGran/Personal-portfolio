@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <ul class="nav-container">
+                <li class="logo"><a href="index.html">Portfolio</a></li>
+
+                <li class="nav-links">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-toggle" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--Hero Section-->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="Images/Child.jpeg" alt="My Picture" alt="Professional headshot of Granton Wafula" class="profile-image" >
+            <h1>Granton Wafula</h1>
+            <p class="tagline">Software Developer</p>
+        </div>
+    </section>
+
+    <!--Personal Details Section-->
+    <section class="personalDetails">
+        <h2>Personal Details</h2>
+        <div class="pDetails-content">
+            <div class="pDetails-text">
+                <p>I've been in the Software Engineering field for over 3 years with a passion for creating digital solutions using modern technology.
+                    I started learning how coding could transform ideas into real and functional systems, and hopefully it has transformed into a career that is all about being dedicated to scalability, efficiency, and user-centered applications. I've specialized in developing software that not only looks polished but also delivers precise performance,
+                    reliability and accessibility to all people through various platforms. Beyond coding, I major in exploring issues concerning emerging technologies, and also mentorship in upcoming developers.
+                    I believe in coming up with pure, maintainable codes and approaching every project with a winning mindset.
+                    My belief is to continue learning and growing while helping institutions, businesses, organizations, and individuals bring their digital visions to life through thoughtful, and well-crafted software solutions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>2026 Grantony | Developed by HTML & CSS</p>
+        <P><a href="grantonywanjala@gmail.com">Contact Me</a></P>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                const navLinks = document.querySelector('.nav-links');
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
